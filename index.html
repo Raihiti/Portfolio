@@ -131,7 +131,8 @@ img,video{display:block;max-width:100%}
 .status-pill{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:.76rem;color:var(--cyan);border:1px solid var(--cyan-line);background:var(--cyan-soft);padding:7px 14px;border-radius:999px;margin-bottom:26px}
 .status-pill .pulse{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 9px var(--cyan);animation:pulse 2s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.8)}}
-#home h1{font-family:var(--display);font-weight:700;color:var(--white);font-size:clamp(2.9rem,9vw,6rem);line-height:.95;letter-spacing:-.025em;margin-bottom:26px}
+#home h1{font-family:var(--display);font-weight:700;color:var(--white);font-size:clamp(2.9rem,9vw,6rem);line-height:.95;letter-spacing:-.025em;margin-bottom:26px;display:flex;align-items:center;gap:.3em;flex-wrap:wrap}
+#home h1 .pp{width:1.15em;height:1.15em;border-radius:50%;object-fit:cover;padding:3px;background:var(--pearl);flex:none}
 .roles{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
 .role{font-family:var(--mono);font-size:clamp(.78rem,1.7vw,.92rem);padding:9px 15px;border-radius:8px;border:1px solid var(--line);background:var(--bg-soft);color:var(--white);display:flex;align-items:center;gap:9px}
 .role .rd{width:8px;height:8px;border-radius:2px}
@@ -312,7 +313,7 @@ img,video{display:block;max-width:100%}
     </div>
     <div class="page-in">
       <span class="status-pill r"><span class="pulse"></span>Open to apprenticeship — gameplay / XR programming</span>
-      <h1 class="r">Raihiti <span class="pearl">Tirao</span></h1>
+      <h1 class="r"><img class="pp" src="media/profile.png" alt="Photo de Raihiti Tirao" onerror="this.remove()"><span>Raihiti <span class="pearl">Tirao</span></span></h1>
       <div class="roles r">
         <span class="role"><span class="rd"></span>Gameplay Programmer</span>
         <span class="role"><span class="rd"></span>Unreal Engine 5</span>
@@ -505,6 +506,20 @@ const PROJECTS = [
       {type:'img', src:'media/WiresCables_image02.jpg', alt:'Code'},
       {type:'img', src:'media/WiresCables_image03.jpg', alt:'Code'},
       {type:'img', src:'media/WiresCables_image04.jpg', alt:'Code'}
+    ] },
+
+  { id:'notstarfox', name:'NotStarFox', kind:'School Project', color:'blue', featured:false,
+    award:'',
+    context:'School project · 1 week · Solo', role:'Solo Developer — everything',
+    tagline:'A Star Fox–inspired rail shooter built in one week — endless spline track, procedural city, mouse-only controls.',
+    overview:'A school project with one goal: recreate the feel of a Star Fox–style rail shooter in a single week. I made the entire project myself — every system, enemy and widget — in Unreal Engine 5 Blueprints.',
+    built:'<strong>Everything in the project</strong> — the ship mechanics, the <strong>enemies</strong>, the <strong>UI widgets</strong> and every gameplay system. Highlights: a <strong>modular rail system</strong> where spline segments are added endlessly so the ship can fly forever, and <strong>procedural (PCG) buildings</strong> generated along both sides of the spline.',
+    how:'The whole game is played with <strong>the mouse only</strong>. The ship follows a spline that keeps extending ahead like an endless runner, while PCG spawns the city around each new segment.',
+    result:'A finished game in one week, with as much polish as the deadline allowed.',
+    tags:['UE5','Blueprints','Splines','PCG'],
+    link:'',
+    media:[
+      {type:'video', src:'media/Showcase_NotStarFox_web.mp4'},
     ] },
 ];
 /* =================================================================== */
